@@ -1,0 +1,29 @@
+{
+  "name": "tdh-automation",
+  "version": "1.0.0",
+  "description": "ServRoom staging UI automation (Playwright + TypeScript)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "check:location": "node scripts/check-location.js",
+    "run:current": "node scripts/run-current.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/mailparser": "^3.9.0",
+    "@types/node": "^25.9.4",
+    "imapflow": "^2.12.1",
+    "jsqr": "^1.4.0",
+    "mailparser": "^3.14.5",
+    "mammoth": "^1.8.0",
+    "pdf-parse": "1.1.1",
+    "pngjs": "^7.0.0",
+    "typescript": "^6.0.3"
+  }
+}

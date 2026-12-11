@@ -1,0 +1,3 @@
+tests/staging/services/CreateSpaService.spec.ts
+tests/staging/services/CreateCarRentalService.spec.ts
+tests/staging/services/CreateTourDeskService.spec.ts

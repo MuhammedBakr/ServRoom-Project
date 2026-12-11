@@ -1,0 +1,119 @@
+=====================================================================
+ TDH Automation - commands to run the tests (Windows, Google Chrome)
+=====================================================================
+Project folder:  C:\Users\HP\OneDrive\Desktop\TDH Automation
+
+BEFORE YOU START
+  1) Open a terminal (PowerShell) in the project folder:
+        cd "C:\Users\HP\OneDrive\Desktop\TDH Automation"
+  2) Pause OneDrive syncing (otherwise you can get the EBUSY error).
+  3) First time only, and after any update that adds packages:
+        npm install
+  4) Optional - check that the device location is read from Windows:
+        npm run check:location
+
+---------------------------------------------------------------------
+ RUN EVERYTHING
+---------------------------------------------------------------------
+  All tests, in one Chrome window, one after the other:
+        npx playwright test --headed
+
+---------------------------------------------------------------------
+ LOGIN
+---------------------------------------------------------------------
+  npx playwright test tests/staging/login/Login.spec.ts --headed
+
+---------------------------------------------------------------------
+ UNITS   (create the unit first - the service tests use the last unit)
+---------------------------------------------------------------------
+  Create unit (Location validations, Branding, Unit Guide with the 2 images):
+        npx playwright test tests/staging/units/CreateUnit.spec.ts --headed
+
+  CreateWardUnitGuid (same steps, guide = Word + PDF):
+        npx playwright test tests/staging/units/CreateWardUnitGuid.spec.ts --headed
+
+  ImagesAnswers (same steps, guide = equipment_guide.pdf):
+        npx playwright test tests/staging/units/ImagesAnswers.spec.ts --headed
+
+  Servy suggested questions are related to the uploaded files
+  (creates a unit, scans its QR code, opens the guest site, Chat):
+        npx playwright test tests/staging/units/VerifyServySuggestedQuestions.spec.ts --headed
+
+---------------------------------------------------------------------
+ SERVICES   (each one assigns the service to the last created unit)
+---------------------------------------------------------------------
+  Food Orders:
+        npx playwright test tests/staging/services/CreateFoodOrderService.spec.ts --headed
+
+  Laundry:
+        npx playwright test tests/staging/services/CreateLaundryService.spec.ts --headed
+
+  Spa:
+        npx playwright test tests/staging/services/CreateSpaService.spec.ts --headed
+
+  Tour Desk:
+        npx playwright test tests/staging/services/CreateTourDeskService.spec.ts --headed
+
+  Car Rental:
+        npx playwright test tests/staging/services/CreateCarRentalService.spec.ts --headed
+
+  House Manual (random test sentences):
+        npx playwright test tests/staging/services/CreateHouseManualService.spec.ts --headed
+
+  House Manual with real instructions (CreateServyHouseManaul):
+        npx playwright test tests/staging/services/CreateServyHouseManaul.spec.ts --headed
+
+  House Manual with the instructions you gave (ImgAnswersfromHousemanual):
+        npx playwright test tests/staging/services/ImgAnswersfromHousemanual.spec.ts --headed
+
+  House Manual translation check on the guest site
+  (run one of the House Manual tests above first - it reads the saved instructions):
+        npx playwright test tests/staging/services/VerifyHouseManualTranslation.spec.ts --headed
+
+---------------------------------------------------------------------
+ RECOMMENDED ORDER
+---------------------------------------------------------------------
+  1) CreateUnit  (or CreateWardUnitGuid / ImagesAnswers)
+  2) CreateFoodOrderService
+  3) CreateLaundryService
+  4) CreateSpaService, CreateTourDeskService, CreateCarRentalService
+  5) CreateHouseManualService  (or CreateServyHouseManaul / ImgAnswersfromHousemanual)
+  6) VerifyHouseManualTranslation
+  7) VerifyServySuggestedQuestions
+
+---------------------------------------------------------------------
+ USEFUL OPTIONS
+---------------------------------------------------------------------
+  Run a test by its name (part of the title is enough):
+        npx playwright test -g "Create unit" --headed
+        npx playwright test -g "ImgAnswersfromHousemanual" --headed
+
+  Run two or more files together:
+        npx playwright test tests/staging/units/CreateUnit.spec.ts tests/staging/services/CreateFoodOrderService.spec.ts --headed
+
+  Run a whole folder:
+        npx playwright test tests/staging/services --headed
+        npx playwright test tests/staging/units --headed
+
+  Run without the Chrome window (not recommended here):
+        npx playwright test tests/staging/units/CreateUnit.spec.ts
+
+  Watch step by step (Playwright Inspector):
+        npx playwright test tests/staging/units/CreateUnit.spec.ts --headed --debug
+
+  Show the report of the last run (screenshots, messages, attachments):
+        npx playwright show-report
+     (the same: npm run report)
+
+  List all the tests Playwright finds:
+        npx playwright test --list
+
+---------------------------------------------------------------------
+ IF A TEST FAILS
+---------------------------------------------------------------------
+  Send the error text from the terminal, or the file
+        test-results\<test folder>\error-context.md
+  or a screenshot of the report.
+
+  EBUSY / "resource busy or locked":  pause OneDrive, or move the project
+  to a folder outside OneDrive (for example C:\Projects\TDH Automation).

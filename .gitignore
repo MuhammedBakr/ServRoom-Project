@@ -1,0 +1,18 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Secrets
+.env
+
+# Passwords (copy testData.example.json to testData.json and fill it in)
+test-data/testData.json
+
+# Generated reports
+reports/
+translation-report/

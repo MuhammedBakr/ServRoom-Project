@@ -1,0 +1,10 @@
+{
+    "URL":  "https://app-stg.servroom.ai/login?from=%2F",
+    "ProdURL":  "https://host.servroom.ai/login?from=%2Fhome",
+    "basicAuthUser":  "",
+    "basicAuthPassword":  "",
+    "email":  "",
+    "passWord":  "",
+    "signUpEmail":  "",
+    "signUpPassword":  ""
+}

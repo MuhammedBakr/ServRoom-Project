@@ -1,0 +1,129 @@
+{
+    "items": [
+        {
+            "category": "Essentials",
+            "item": "Wi-Fi",
+            "sentence": "Network Apricot-Test-205, password Sunrise#4471. Router is in the TV cabinet."
+        },
+        {
+            "category": "Essentials",
+            "item": "Air Conditioner / Heater",
+            "sentence": "Remote is in the bedside drawer. Recommended 23°C. Turn AC off when you leave the balcony door open."
+        },
+        {
+            "category": "Essentials",
+            "item": "Light Controls",
+            "sentence": "The main light switches are next to the entrance door. The bedroom and living room lights have their own switches on the wall beside each door."
+        },
+        {
+            "category": "Essentials",
+            "item": "Power Breaker",
+            "sentence": "The power breaker box is behind the entrance door. If the power goes off, lift the main switch back up. If it trips again, call the host."
+        },
+        {
+            "category": "Essentials",
+            "item": "Thermostat",
+            "sentence": "The thermostat is on the living room wall. Set it between 22°C and 24°C and do not cover it."
+        },
+        {
+            "category": "Essentials",
+            "item": "Hot Water System",
+            "sentence": "The water heater switch is in the bathroom. Turn it on 15 minutes before showering and turn it off afterwards."
+        },
+        {
+            "category": "Essentials",
+            "item": "Fire Extinguisher",
+            "sentence": "The fire extinguisher is in the kitchen, next to the entrance. Pull the pin, aim at the base of the fire and squeeze the handle. Call 180 in case of fire."
+        },
+        {
+            "category": "Essentials",
+            "item": "Emergency Exits",
+            "sentence": "The emergency exit is the stairwell door at the end of the corridor on your floor. Do not use the lift in case of fire."
+        },
+        {
+            "category": "Electronics",
+            "item": "TV",
+            "sentence": "The TV is a 50-inch smart TV in the living room. Use the black remote on the table; Netflix and YouTube are already logged in."
+        },
+        {
+            "category": "Electronics",
+            "item": "Sound System",
+            "sentence": "The sound system is under the TV. Press the power button, choose Bluetooth and pair it with your phone. Please keep the volume low after 10 PM."
+        },
+        {
+            "category": "Electronics",
+            "item": "Microwave",
+            "sentence": "The microwave is on the kitchen counter. Use only microwave-safe dishes and never put metal inside."
+        },
+        {
+            "category": "Electronics",
+            "item": "Oven",
+            "sentence": "The oven is under the stove. Preheat it to 180°C for 10 minutes, use oven gloves and turn it off when you finish."
+        },
+        {
+            "category": "Electronics",
+            "item": "Stove / Cooker",
+            "sentence": "The stove has 4 burners. Turn the knob and hold for 3 seconds to light it, never leave it unattended and make sure the gas is off after cooking."
+        },
+        {
+            "category": "Electronics",
+            "item": "Refrigerator",
+            "sentence": "The unit contains a black refrigerator, 1 m high. Please keep the door closed and do not unplug it."
+        },
+        {
+            "category": "Electronics",
+            "item": "Dishwasher",
+            "sentence": "The dishwasher is under the kitchen counter. Load the dishes, add a tablet and start the normal cycle."
+        },
+        {
+            "category": "Electronics",
+            "item": "Coffee Machine",
+            "sentence": "The coffee machine is in the kitchen. Fill the water tank, insert a capsule and press the button. Capsules are in the top drawer."
+        },
+        {
+            "category": "Electronics",
+            "item": "Electric Kettle",
+            "sentence": "The electric kettle is in the kitchen next to the coffee machine. Fill it with water up to the max line before switching it on."
+        },
+        {
+            "category": "Electronics",
+            "item": "Washing Machine",
+            "sentence": "Use the \"Quick 30\" program. Detergent is under the kitchen sink."
+        },
+        {
+            "category": "Electronics",
+            "item": "Dryer",
+            "sentence": "The dryer is next to the washing machine. Clean the lint filter after each use and use the 60 minute cycle."
+        },
+        {
+            "category": "Electronics",
+            "item": "Blender",
+            "sentence": "The blender is in the kitchen cabinet above the kettle. Close the lid firmly before starting and unplug it after use."
+        },
+        {
+            "category": "Access & Safety",
+            "item": "Smart Lock / Keypad",
+            "sentence": "Door code 8352, then press the lock button. If the code fails, call the host."
+        },
+        {
+            "category": "Access & Safety",
+            "item": "Physical Keys",
+            "sentence": "A spare physical key is in the lock box next to the entrance door. Please return it to the lock box when you check out."
+        },
+        {
+            "category": "Access & Safety",
+            "item": "Security Cameras",
+            "sentence": "There are security cameras in the building entrance and the corridors only. There are no cameras inside the unit."
+        },
+        {
+            "category": "Access & Safety",
+            "item": "Parking Instructions",
+            "sentence": "Free parking is available in front of the building. Please do not block the neighbors' entrance."
+        },
+        {
+            "category": "Access & Safety",
+            "item": "Elevator Access",
+            "sentence": "The elevator is at the end of the lobby. Press the floor number; if it stops working, use the stairs and let us know."
+        }
+    ]
+}

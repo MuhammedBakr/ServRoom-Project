@@ -1,0 +1,387 @@
+{
+  "idQuestion": "What device is in this image?",
+  "idkPattern": "\\b(not|no|n't|never|unable|cannot|without|lack|lacks|missing)\\b[^.\\n]{0,80}?(available|provided|described|mention|cover|includ|list|document|specif|found|stated|known|know|information|info\\b|details|instruction|data|guidance|defined|offered|supported|indicated|exist|address|contain|say|see|determine|identify|confirm|answer|help)|\\bnot (enough|sufficient)\\b|\\bno (such |further |additional )?(information|info|details|instructions|data|mention)|\\bunavailable\\b|\\bout of scope\\b|\\bbeyond (what|the)\\b|\\bcontact (the )?(host|property)\\b|\\bask (the )?(host|property)\\b|\\bsorry\\b|\\bunfortunately\\b|\\bi (do not|don'?t) (have|know)\\b|\\b(check|confirm|speak|talk) with (the )?(host|property)\\b|\\bin (my|the|our) guides?\\b[^.\\n]{0,40}\\b(not|no)\\b|\\bnot (currently )?(installed|supported|offered|part of)\\b|\\b(isn|aren|wasn|weren|doesn|don|didn|can|couldn|won)'t\\b[^.\\n]{0,60}?(provid|describ|mention|cover|includ|list|document|specif|have|know|find|available|installed|support)",
+  "devices": [
+    {
+      "device": "Coffee machine",
+      "image": "Coffee_Machine.png",
+      "deviceWords": "coffee|espresso|capsule|nespresso",
+      "questions": [
+        {
+          "question": "How do I make an espresso?",
+          "keys": [
+            "lever",
+            "capsule",
+            "40 ?ml|small cup",
+            "tank|water",
+            "green"
+          ]
+        },
+        {
+          "question": "How do I make a lungo, the bigger coffee?",
+          "keys": [
+            "large cup|big cup|large button",
+            "110"
+          ]
+        },
+        {
+          "question": "What does the red blinking light mean?",
+          "keys": [
+            "tank",
+            "empty|not seated|refill"
+          ]
+        },
+        {
+          "question": "Where are the capsules and how many are free?",
+          "keys": [
+            "drawer",
+            "\\b6\\b|six"
+          ]
+        },
+        {
+          "question": "How do I remove the used capsule?",
+          "keys": [
+            "lever",
+            "bin|eject"
+          ]
+        }
+      ],
+      "unknown": [
+        "How do I descale the machine?",
+        "Can this machine make hot milk foam with a built-in frother?"
+      ]
+    },
+    {
+      "device": "Air conditioner remote",
+      "image": "Air_Conditioner_Heater.png",
+      "deviceWords": "air ?condition|\\bac\\b|a/c|remote",
+      "questions": [
+        {
+          "question": "How do I set the AC to cool mode?",
+          "keys": [
+            "mode",
+            "cool|snowflake",
+            "24"
+          ]
+        },
+        {
+          "question": "What should I do if the remote display is blank?",
+          "keys": [
+            "batter|aaa",
+            "drawer|tv unit"
+          ]
+        },
+        {
+          "question": "What does the SLEEP button do?",
+          "keys": [
+            "temperature",
+            "night|overnight",
+            "energy|slowly|gradual"
+          ]
+        },
+        {
+          "question": "How can I change the fan speed?",
+          "keys": [
+            "fan",
+            "auto",
+            "low|medium|high"
+          ]
+        },
+        {
+          "question": "What should I do before leaving the apartment?",
+          "keys": [
+            "off",
+            "window"
+          ]
+        }
+      ],
+      "unknown": [
+        "How do I set a timer to turn the AC off after 3 hours?",
+        "How do I clean the AC filter?"
+      ]
+    },
+    {
+      "device": "Smart TV remote",
+      "image": "TV.png",
+      "deviceWords": "\\btv\\b|television|remote|samsung",
+      "questions": [
+        {
+          "question": "How do I open Netflix?",
+          "keys": [
+            "netflix",
+            "button",
+            "bottom"
+          ]
+        },
+        {
+          "question": "How do I switch the TV to HDMI?",
+          "keys": [
+            "source",
+            "hdmi"
+          ]
+        },
+        {
+          "question": "How do I turn the TV on?",
+          "keys": [
+            "red",
+            "power",
+            "top"
+          ]
+        },
+        {
+          "question": "What should I do with my Netflix account before check-out?",
+          "keys": [
+            "log ?out|sign ?out"
+          ]
+        },
+        {
+          "question": "Where is the volume control and the channel control?",
+          "keys": [
+            "volume",
+            "left",
+            "channel",
+            "right"
+          ]
+        }
+      ],
+      "unknown": [
+        "How do I set a sleep timer on the TV?",
+        "How do I install the Disney+ app on the TV?"
+      ]
+    },
+    {
+      "device": "Washing machine",
+      "image": "Washing_Machine.png",
+      "deviceWords": "washing|washer|laundry",
+      "questions": [
+        {
+          "question": "How do I start a normal wash?",
+          "keys": [
+            "cotton",
+            "start",
+            "pause|dial"
+          ]
+        },
+        {
+          "question": "What is the maximum load for the washing machine?",
+          "keys": [
+            "7 ?kg"
+          ]
+        },
+        {
+          "question": "Where do I put the detergent and the softener?",
+          "keys": [
+            "left",
+            "drawer",
+            "softener|flower"
+          ]
+        },
+        {
+          "question": "How long does a normal cycle take?",
+          "keys": [
+            "1 ?(hour|h).{0,12}45|105|hour"
+          ]
+        },
+        {
+          "question": "Is there a dryer, and where can I dry my clothes?",
+          "keys": [
+            "no|not",
+            "rack",
+            "balcony"
+          ]
+        }
+      ],
+      "unknown": [
+        "How do I clean the washing machine filter?",
+        "Does the washing machine have a steam function?"
+      ]
+    },
+    {
+      "device": "Wi-Fi router",
+      "image": "WiFi.png",
+      "deviceWords": "wi-?fi|router|internet|network",
+      "questions": [
+        {
+          "question": "What are the Wi-Fi network name and password?",
+          "keys": [
+            "servy-guest-12",
+            "welcome2024"
+          ]
+        },
+        {
+          "question": "What should I do if the internet stops working?",
+          "keys": [
+            "unplug",
+            "10 seconds|10 sec",
+            "2 minutes|two minutes"
+          ]
+        },
+        {
+          "question": "What does a red light on the router mean?",
+          "keys": [
+            "red",
+            "no internet",
+            "host"
+          ]
+        },
+        {
+          "question": "What does a solid green light on the router mean?",
+          "keys": [
+            "green",
+            "working|internet"
+          ]
+        },
+        {
+          "question": "Where is the router located?",
+          "keys": [
+            "tv",
+            "unit|stand|cabinet"
+          ]
+        }
+      ],
+      "unknown": [
+        "How do I change the Wi-Fi password?",
+        "What is the internet speed of this connection?"
+      ]
+    },
+    {
+      "device": "Microwave",
+      "image": "Microwave.png",
+      "deviceWords": "microwave",
+      "questions": [
+        {
+          "question": "Can I put metal or aluminium foil inside the microwave?",
+          "keys": [
+            "no|never|not",
+            "metal|foil"
+          ]
+        },
+        {
+          "question": "How do I set the power and the time?",
+          "keys": [
+            "left",
+            "right",
+            "knob",
+            "minute"
+          ]
+        },
+        {
+          "question": "How do I start and stop the microwave?",
+          "keys": [
+            "automatic",
+            "open",
+            "door"
+          ]
+        },
+        {
+          "question": "How do I clean the microwave?",
+          "keys": [
+            "damp",
+            "cloth|wipe"
+          ]
+        },
+        {
+          "question": "Which power level should I use for reheating food?",
+          "keys": [
+            "medium"
+          ]
+        }
+      ],
+      "unknown": [
+        "How do I use the grill or defrost function on the microwave?",
+        "How do I set the child lock on the microwave?"
+      ]
+    },
+    {
+      "device": "Water heater",
+      "image": "Hot_Water_System.png",
+      "deviceWords": "water heater|heater|hot water|boiler|switch",
+      "questions": [
+        {
+          "question": "How do I get hot water for a shower?",
+          "keys": [
+            "red",
+            "switch",
+            "20 minutes|20 min"
+          ]
+        },
+        {
+          "question": "What does the orange light mean?",
+          "keys": [
+            "orange",
+            "heating"
+          ]
+        },
+        {
+          "question": "How long does the hot water last?",
+          "keys": [
+            "15 minutes|15 min"
+          ]
+        },
+        {
+          "question": "Should I switch the water heater off?",
+          "keys": [
+            "off",
+            "after|leave"
+          ]
+        },
+        {
+          "question": "Where is the water heater switch?",
+          "keys": [
+            "bathroom",
+            "door|panel|next to"
+          ]
+        }
+      ],
+      "unknown": [
+        "How do I adjust the water temperature of the heater?",
+        "What is the tank capacity in liters?"
+      ]
+    },
+    {
+      "device": "Smart door lock",
+      "image": "Smart_Lock_Keypad.png",
+      "deviceWords": "lock|keypad|door",
+      "questions": [
+        {
+          "question": "How do I unlock the door?",
+          "keys": [
+            "6-?digit|six",
+            "code",
+            "#|hash",
+            "green|beep"
+          ]
+        },
+        {
+          "question": "How long until the door locks again by itself?",
+          "keys": [
+            "10 seconds|10 sec|auto"
+          ]
+        },
+        {
+          "question": "What happens if I enter a wrong code 3 times?",
+          "keys": [
+            "lock",
+            "5 minutes|five minutes"
+          ]
+        },
+        {
+          "question": "How do I lock the door manually?",
+          "keys": [
+            "lock icon|lock button|lock symbol|icon"
+          ]
+        },
+        {
+          "question": "What should I do if the keypad shows a low-battery icon or does not respond?",
+          "keys": [
+            "host|contact"
+          ]
+        }
+      ],
+      "unknown": [
+        "How do I change my guest code?",
+        "Can I unlock the door with a fingerprint or my phone app?"
+      ]
+    }
+  ]
+}

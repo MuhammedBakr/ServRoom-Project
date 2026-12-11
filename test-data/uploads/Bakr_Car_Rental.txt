@@ -1,0 +1,20 @@
+========================================================================
+       ELITE DUBAI CAR RENTAL — SPORTS & CONVERTIBLES
+                  PUBLIC RATES 2024  |  Prices in AED (VAT incl.)
+========================================================================
+
+  CAT   MODEL                              MIN AGE   1-2 DAYS    3-6 DAYS    7-14 DAYS
+  --------------------------------------------------------------------
+  S1    MINI Cooper Convertible            25 yrs    AED 680     AED 590     AED 520
+  S2    Fiat Abarth 595                    21 yrs    AED 850     AED 770     AED 680
+  S3    BMW Z4                             21 yrs    AED 1010    AED 940     AED 850
+  S3    Dodge Challenger                   23 yrs    AED 1010    AED 940     AED 850
+  S4    Chevrolet Camaro                   21 yrs    AED 1110    AED 1010    AED 940
+  S5    Ford Mustang GT Convertible        23 yrs    AED 1180    AED 1110    AED 1010
+  S6    BMW 4-Series 420 Convertible       21 yrs    AED 1270    AED 1180    AED 1110
+  S7    Porsche Boxster GTS                23 yrs    AED 1530    AED 1350    AED 1180
+
+========================================================================
+  Daily KM Allowance: 250 km  |  Extra KM: AED 13/km
+  Bookings: info@elitedubai.ae  |  www.elitedubaicarrental.com
+========================================================================
