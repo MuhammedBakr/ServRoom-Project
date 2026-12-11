@@ -1,5 +1,5 @@
 {
-  "name": "tdh-automation",
+  "name": "servroom-project",
   "version": "1.0.0",
   "description": "ServRoom staging UI automation (Playwright + TypeScript)",
   "main": "index.js",

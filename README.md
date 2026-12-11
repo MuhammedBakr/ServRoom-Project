@@ -1,4 +1,4 @@
-# TDH Automation
+# ServRoom Project
 
 ServRoom UI automation (Playwright + TypeScript).
 
